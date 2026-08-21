@@ -1,8 +1,10 @@
+
+
 # Multi-objective
 # Application of Multi-objective Optimization Algorithm in Cluster Task Scheduling Problem：
 1.多目标优化算法：采用NSGA-II算法：
  
-  参考文献：(1) A Fast and Elitist Multiobjective Genetic Algorithm:NSGA-II Kalyanmoy Deb, Associate Member, IEEE, Amrit Pratap, Sameer                    Agarwal, and T. Meyarivan
+  参考文献：(1) A Fast and Elitist Multiobjective Genetic Algorithm: NSGA-II Kalyanmoy Deb, Associate Member, IEEE, Amrit Pratap, Sameer                    Agarwal, and T. Meyarivan
   
   参考代码：(1) http://www.iitk.ac.in/kangal/codes.shtml
           
@@ -25,5 +27,3 @@
     
     
  更多问题：Contact：colynhn@gmail.com or colynhn@foxmail.com
-            
-   
